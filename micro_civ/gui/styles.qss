@@ -1,0 +1,135 @@
+QMainWindow#mainWindow {
+    background-color: #EAF3FB;
+}
+
+QWidget {
+    color: #213A59;
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-size: 13px;
+}
+
+QFrame#mapPanel,
+QFrame#logPanel,
+QFrame#controlBar {
+    background-color: #FFFFFF;
+    border: 1px solid #CFE0F2;
+    border-radius: 12px;
+}
+
+QWidget#infoPanel {
+    background-color: transparent;
+}
+
+QFrame#infoCard {
+    background-color: #FFFFFF;
+    border: 1px solid #CFE0F2;
+    border-radius: 12px;
+}
+
+QFrame#mapGridWrap {
+    background-color: #F6FAFF;
+    border: 1px solid #D5E6F8;
+    border-radius: 12px;
+}
+
+QLabel#panelTitle {
+    font-size: 15px;
+    font-weight: 700;
+    color: #24486F;
+}
+
+QLabel#cardTitle {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2A4F78;
+}
+
+QLabel#valueKey {
+    color: #4F6D91;
+}
+
+QLabel#valueData {
+    color: #1C3C61;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+QLabel#paragraph {
+    color: #35597F;
+    line-height: 1.35;
+}
+
+QPlainTextEdit#logViewer {
+    background-color: #F6FAFF;
+    border: 1px solid #D8E8F8;
+    border-radius: 8px;
+    color: #21425F;
+    font-family: "Consolas", "Cascadia Code", monospace;
+    font-size: 12px;
+    padding: 8px;
+}
+
+QPushButton {
+    border-radius: 8px;
+    padding: 7px 14px;
+    border: 1px solid #86B6E7;
+    background-color: #DFF0FF;
+    color: #1E4E7E;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #D2EAFF;
+}
+
+QPushButton:pressed {
+    background-color: #B8DBFB;
+}
+
+QPushButton#primaryButton {
+    background-color: #6EB5F0;
+    border: 1px solid #4E96D4;
+    color: white;
+}
+
+QPushButton#primaryButton:hover {
+    background-color: #5FA8E5;
+}
+
+QPushButton#primaryButton:pressed {
+    background-color: #4A94D4;
+}
+
+QPushButton#secondaryButton {
+    background-color: #E6F4FF;
+    color: #2D5F90;
+}
+
+QPushButton#dangerButton {
+    background-color: #FFE6E8;
+    border: 1px solid #E9B4BB;
+    color: #9C3D49;
+}
+
+QPushButton#dangerButton:hover {
+    background-color: #FFD8DC;
+}
+
+QComboBox#speedCombo {
+    border: 1px solid #A8C7E6;
+    border-radius: 8px;
+    padding: 6px 8px;
+    min-width: 124px;
+    background-color: #FFFFFF;
+}
+
+QComboBox#speedCombo QAbstractItemView {
+    border: 1px solid #A8C7E6;
+    selection-background-color: #DDEEFF;
+}
+
+QLabel#statusText {
+    color: #366690;
+    font-weight: 700;
+}
+
